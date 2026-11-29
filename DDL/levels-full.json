@@ -8163,7 +8163,14 @@
     "name": "deFLYTROOPment",
     "rank": 212,
     "author": "monthmai",
-    "records": [],
+    "records": [
+      {
+        "user": "Unnited",
+        "link": "https://youtu.be/_Vqz_x8EXRw",
+        "percent": 100,
+        "hz": 120
+      }
+    ],
     "creators": [
       "monthmai"
     ],
