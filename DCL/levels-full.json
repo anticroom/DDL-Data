@@ -1483,46 +1483,52 @@
     "author": "TheRealSailent",
     "records": [
       {
-        "hz": 60,
-        "link": "https://www.youtube.com/watch?v=XkzOeUTdnNI",
         "user": "DarkScylla",
-        "percent": 100
+        "link": "https://www.youtube.com/watch?v=XkzOeUTdnNI",
+        "percent": 100,
+        "hz": 60
       },
       {
-        "hz": 60,
-        "link": "https://youtu.be/8L_cBXuPpDU",
         "user": "bekon",
-        "percent": 100
+        "link": "https://youtu.be/8L_cBXuPpDU",
+        "percent": 100,
+        "hz": 60
       },
       {
-        "hz": 60,
-        "link": "https://youtu.be/8xz_2_uaGrU",
         "user": "MiRPacK19",
-        "percent": 100
+        "link": "https://youtu.be/8xz_2_uaGrU",
+        "percent": 100,
+        "hz": 60
       },
       {
-        "hz": 60,
-        "link": "https://medal.tv/games/geometry-dash/clips/moi4zNB3TCuQ0LBk2?invite=cr-MSx5dDgsMzAyODY0OTQ4",
         "user": "Montan",
-        "percent": 100
+        "link": "https://medal.tv/games/geometry-dash/clips/moi4zNB3TCuQ0LBk2?invite=cr-MSx5dDgsMzAyODY0OTQ4",
+        "percent": 100,
+        "hz": 60
       },
       {
-        "hz": 60,
-        "link": "https://medal.tv/games/geometry-dash/clips/msGyfHRA0rEJJlKtj?invite=cr-MSxlYnIsNDc0NzU4NTcw&v=25",
         "user": "Metal",
-        "percent": 100
+        "link": "https://medal.tv/games/geometry-dash/clips/msGyfHRA0rEJJlKtj?invite=cr-MSxlYnIsNDc0NzU4NTcw&v=25",
+        "percent": 100,
+        "hz": 60
       },
       {
-        "hz": 60,
-        "link": "https://youtu.be/k56o995dl_0",
         "user": "luvo",
-        "percent": 100
+        "link": "https://youtu.be/k56o995dl_0",
+        "percent": 100,
+        "hz": 60
       },
       {
-        "hz": 60,
-        "link": "https://youtu.be/irAhDiSwbvg?si=DFZ0TY81HDZnNyXE",
         "user": "trappp",
-        "percent": 100
+        "link": "https://youtu.be/irAhDiSwbvg?si=DFZ0TY81HDZnNyXE",
+        "percent": 100,
+        "hz": 60
+      },
+      {
+        "user": "Bruv961",
+        "link": "https://youtu.be/AXhMZvhlD5s",
+        "percent": 100,
+        "hz": 60
       }
     ],
     "creators": [
