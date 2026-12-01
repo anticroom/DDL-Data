@@ -10848,46 +10848,52 @@
     "author": "LeifY",
     "records": [
       {
-        "hz": 240,
-        "link": "https://www.youtube.com/live/1LJZskLL7ns?si=ScAO1ZFYfANpFc4x",
         "user": "shafikdabest",
-        "percent": 100
+        "link": "https://www.youtube.com/live/1LJZskLL7ns?si=ScAO1ZFYfANpFc4x",
+        "percent": 100,
+        "hz": 240
       },
       {
-        "hz": 480,
-        "link": "https://medal.tv/games/geometry-dash/clips/mjICk9nizr9XTmNY_?invite=cr-MSxqRDUsMjA1MTMxODQ5&v=85",
         "user": "Kyf4ri",
-        "percent": 100
+        "link": "https://medal.tv/games/geometry-dash/clips/mjICk9nizr9XTmNY_?invite=cr-MSxqRDUsMjA1MTMxODQ5&v=85",
+        "percent": 100,
+        "hz": 480
       },
       {
-        "hz": 360,
-        "link": "https://drive.google.com/file/d/1oov80FeBWEGz8k14zVgyJSVD7n1H1DcG/view?usp=sharing",
         "user": "WobluGD",
-        "percent": 100
+        "link": "https://drive.google.com/file/d/1oov80FeBWEGz8k14zVgyJSVD7n1H1DcG/view?usp=sharing",
+        "percent": 100,
+        "hz": 360
       },
       {
-        "hz": 60,
-        "link": "https://youtu.be/L06-Doocw-k",
         "user": "rasvaninx",
-        "percent": 100
+        "link": "https://youtu.be/L06-Doocw-k",
+        "percent": 100,
+        "hz": 60
       },
       {
-        "hz": 480,
-        "link": "https://streamable.com/13fqzt",
         "user": "luvo",
-        "percent": 100
+        "link": "https://streamable.com/13fqzt",
+        "percent": 100,
+        "hz": 480
       },
       {
-        "hz": 600,
-        "link": "https://www.youtube.com/watch?v=hkx72lUwrak",
         "user": "TheN0thing",
-        "percent": 100
+        "link": "https://www.youtube.com/watch?v=hkx72lUwrak",
+        "percent": 100,
+        "hz": 600
       },
       {
-        "hz": 120,
-        "link": "https://youtu.be/n82KFJtQjYY",
         "user": "Unnited",
-        "percent": 100
+        "link": "https://youtu.be/n82KFJtQjYY",
+        "percent": 100,
+        "hz": 120
+      },
+      {
+        "user": "jaskebingchil",
+        "link": "https://www.youtube.com/watch?v=O-Ppl2rR5KE",
+        "percent": 100,
+        "hz": 60
       }
     ],
     "creators": [
