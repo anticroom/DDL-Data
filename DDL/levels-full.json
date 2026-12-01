@@ -7286,100 +7286,106 @@
     "author": "Uuuu3173fl",
     "records": [
       {
-        "hz": 60,
-        "link": "https://youtu.be/bMKoKLDk0v4",
         "user": "luvo",
-        "percent": 100
+        "link": "https://youtu.be/bMKoKLDk0v4",
+        "percent": 100,
+        "hz": 60
       },
       {
-        "hz": 144,
-        "link": "https://medal.tv/games/geometry-dash/clips/mxjiP6Z1jOc_T5XY8?invite=cr-MSx5NTgsNTcxODQwMzE0&v=76",
         "user": "Tissue",
-        "percent": 100
+        "link": "https://medal.tv/games/geometry-dash/clips/mxjiP6Z1jOc_T5XY8?invite=cr-MSx5NTgsNTcxODQwMzE0&v=76",
+        "percent": 100,
+        "hz": 144
       },
       {
-        "hz": 75,
-        "link": "https://www.youtube.com/watch?v=GmSSdYhFbZY",
         "user": "plobtoiltr",
-        "percent": 100
+        "link": "https://www.youtube.com/watch?v=GmSSdYhFbZY",
+        "percent": 100,
+        "hz": 75
       },
       {
-        "hz": 240,
-        "link": "https://youtu.be/bP9n7DLt3_8",
         "user": "s",
-        "percent": 100
+        "link": "https://youtu.be/bP9n7DLt3_8",
+        "percent": 100,
+        "hz": 240
       },
       {
-        "hz": 60,
-        "link": "https://youtu.be/mEHo8hG_kew",
         "user": "Inno",
-        "percent": 100
+        "link": "https://youtu.be/mEHo8hG_kew",
+        "percent": 100,
+        "hz": 60
       },
       {
-        "hz": 60,
-        "link": "https://medal.tv/games/screen-capture/clips/mRtbE5Z0mLuDNh_Uw?invite=cr-MSxqM2ssMjI5NDc3NzQ2",
         "user": "redchance",
-        "percent": 100
+        "link": "https://medal.tv/games/screen-capture/clips/mRtbE5Z0mLuDNh_Uw?invite=cr-MSxqM2ssMjI5NDc3NzQ2",
+        "percent": 100,
+        "hz": 60
       },
       {
-        "hz": 480,
-        "link": "https://medal.tv/ru/games/geometry-dash/clips/mRoUnh9gO2nQwQrfN?invite=cr-MSxoYTksNDY3NDk0ODk5&v=71",
         "user": "Ratchik",
-        "percent": 100
+        "link": "https://medal.tv/ru/games/geometry-dash/clips/mRoUnh9gO2nQwQrfN?invite=cr-MSxoYTksNDY3NDk0ODk5&v=71",
+        "percent": 100,
+        "hz": 480
       },
       {
-        "hz": 60,
-        "link": "https://www.youtube.com/watch?v=SkXtDHUiQq8",
         "user": "saturn64gd",
-        "percent": 100
+        "link": "https://www.youtube.com/watch?v=SkXtDHUiQq8",
+        "percent": 100,
+        "hz": 60
       },
       {
-        "hz": 6767,
-        "link": "https://youtu.be/laPUlnEOCMk",
         "user": "shafikdabest",
-        "percent": 100
+        "link": "https://youtu.be/laPUlnEOCMk",
+        "percent": 100,
+        "hz": 6767
       },
       {
-        "hz": 240,
-        "link": "https://youtu.be/zwITpcH0CI4",
         "user": "Amethema",
-        "percent": 100
+        "link": "https://youtu.be/zwITpcH0CI4",
+        "percent": 100,
+        "hz": 240
       },
       {
-        "hz": 240,
-        "link": "https://youtu.be/XA2ZAGgVshE",
         "user": "Managii",
-        "percent": 100
+        "link": "https://youtu.be/XA2ZAGgVshE",
+        "percent": 100,
+        "hz": 240
       },
       {
-        "hz": 60,
-        "link": "https://youtu.be/2dIs66W3k5I",
         "user": "Rogagon_01",
-        "percent": 100
+        "link": "https://youtu.be/2dIs66W3k5I",
+        "percent": 100,
+        "hz": 60
       },
       {
-        "hz": 60,
-        "link": "https://medal.tv/games/geometry-dash/clips/mYrP4DF9bgQY1-Wmx?invite=cr-MSxKbGosMjgxNzg3NzY0&v=68",
         "user": "stasqq",
-        "percent": 100
+        "link": "https://medal.tv/games/geometry-dash/clips/mYrP4DF9bgQY1-Wmx?invite=cr-MSxKbGosMjgxNzg3NzY0&v=68",
+        "percent": 100,
+        "hz": 60
       },
       {
-        "hz": 60,
-        "link": "https://youtu.be/bsri9yFxSOw",
         "user": "Carus",
-        "percent": 100
+        "link": "https://youtu.be/bsri9yFxSOw",
+        "percent": 100,
+        "hz": 60
       },
       {
-        "hz": 720,
-        "link": "https://youtu.be/bCGbVB6UdjQ",
         "user": "jamaloe",
-        "percent": 100
+        "link": "https://youtu.be/bCGbVB6UdjQ",
+        "percent": 100,
+        "hz": 720
       },
       {
-        "hz": 240,
-        "link": "https://youtu.be/xq_jdNn7_1Y",
         "user": "TheBaconSurvivor",
-        "percent": 100
+        "link": "https://youtu.be/xq_jdNn7_1Y",
+        "percent": 100,
+        "hz": 240
+      },
+      {
+        "user": "bistfr",
+        "link": "https://youtu.be/CzMZUgmgKtg",
+        "percent": 100,
+        "hz": 240
       }
     ],
     "creators": [
