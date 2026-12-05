@@ -635,7 +635,14 @@
     "note": null,
     "rank": 29,
     "author": "paperguy",
-    "records": [],
+    "records": [
+      {
+        "user": "Andygames92",
+        "link": "https://youtu.be/srYC5hTy8Ls?is=NUJWXEWCt9bZl6x9",
+        "percent": 100,
+        "hz": 60
+      }
+    ],
     "creators": [
       "paperguy",
       "synactive gd",
