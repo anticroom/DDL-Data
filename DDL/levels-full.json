@@ -214,10 +214,10 @@
     "author": "Eskimi",
     "records": [
       {
-        "hz": 240,
-        "link": "https://youtu.be/SnBwwuJvubs",
         "user": "santiricca",
-        "percent": 100
+        "link": "https://youtu.be/SnBwwuJvubs",
+        "percent": 100,
+        "hz": 240
       }
     ],
     "creators": [
@@ -227,7 +227,8 @@
     "password": "free Copyable",
     "verifier": "Eskimi",
     "verification": "https://youtu.be/0VS6D8fPzPk",
-    "percentToQualify": 67
+    "percentToQualify": 67,
+    "showcase": "https://www.youtube.com/watch?v=3MxW76o2HZI"
   },
   {
     "id": 151403100,
