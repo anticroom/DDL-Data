@@ -101,28 +101,28 @@
     "author": "aelzfr",
     "records": [
       {
-        "hz": 60,
-        "link": "https://youtu.be/tUmtkOJ1a7U?si=Jx8JJpY-EYk74oFf",
         "user": "ywuChaos",
-        "percent": 100
+        "link": "https://youtu.be/tUmtkOJ1a7U?si=Jx8JJpY-EYk74oFf",
+        "percent": 100,
+        "hz": 60
       },
       {
-        "hz": 60,
-        "link": "https://youtu.be/nCk1BWrRFMM",
         "user": "Aut0Plays",
-        "percent": 100
+        "link": "https://youtu.be/nCk1BWrRFMM",
+        "percent": 100,
+        "hz": 60
       },
       {
-        "hz": 60,
-        "link": "https://medal.tv/games/geometry-dash/clips/nnGdEVx9RgseceOMG?invite=cr-MSxCM1IsMjgxNzg3NzY0",
         "user": "stasqq",
-        "percent": 100
+        "link": "https://medal.tv/games/geometry-dash/clips/nnGdEVx9RgseceOMG?invite=cr-MSxCM1IsMjgxNzg3NzY0",
+        "percent": 100,
+        "hz": 60
       },
       {
-        "hz": 60,
-        "link": "https://youtu.be/pE1nLvfKhJM",
         "user": "SnackFiend002",
-        "percent": 100
+        "link": "https://youtu.be/pE1nLvfKhJM",
+        "percent": 100,
+        "hz": 60
       }
     ],
     "creators": [
@@ -132,7 +132,8 @@
     "password": "free Copyable",
     "verifier": "aelzfr",
     "verification": "https://www.youtube.com/watch?v=W0bpITDSxQA",
-    "percentToQualify": 100
+    "percentToQualify": 100,
+    "showcase": "https://www.youtube.com/watch?v=4gFAr6i2T9M"
   },
   {
     "id": 146213591,
