@@ -331,16 +331,16 @@
     "author": "hogridergaming",
     "records": [
       {
-        "hz": 240,
-        "link": "https://www.youtube.com/watch?v=QIR4tBzbcKI",
         "user": "Jpotww",
-        "percent": 100
+        "link": "https://www.youtube.com/watch?v=QIR4tBzbcKI",
+        "percent": 100,
+        "hz": 240
       },
       {
-        "hz": 240,
-        "link": "https://www.youtube.com/watch?v=3RhCwjTqi04",
         "user": "bleoodziger",
-        "percent": 100
+        "link": "https://www.youtube.com/watch?v=3RhCwjTqi04",
+        "percent": 100,
+        "hz": 240
       }
     ],
     "creators": [
@@ -351,6 +351,7 @@
     "verifier": "hogridergaming",
     "verification": "https://youtu.be/tB9DZW-1WwQ",
     "percentToQualify": 58,
+    "showcase": "https://www.youtube.com/watch?v=Fy9iVb4kBgo",
     "_id": "93",
     "rank": 17
   },
