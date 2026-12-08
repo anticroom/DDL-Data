@@ -1208,22 +1208,22 @@
     "author": "SnackFiend002",
     "records": [
       {
-        "hz": 60,
-        "link": "https://youtu.be/INGN9DnFqG8?si=WaW55ivZa9BZsHvW",
         "user": "DarkScylla",
-        "percent": 100
+        "link": "https://youtu.be/INGN9DnFqG8?si=WaW55ivZa9BZsHvW",
+        "percent": 100,
+        "hz": 60
       },
       {
-        "hz": 60,
-        "link": "https://www.youtube.com/watch?v=frjYUnKUK4c",
         "user": "bekon",
-        "percent": 100
+        "link": "https://www.youtube.com/watch?v=frjYUnKUK4c",
+        "percent": 100,
+        "hz": 60
       },
       {
-        "hz": 60,
-        "link": "https://youtu.be/qGYxMjNfJ4M?si=kK2fo0mqigkeK2ZI",
         "user": "MiRPacK19",
-        "percent": 100
+        "link": "https://youtu.be/qGYxMjNfJ4M?si=kK2fo0mqigkeK2ZI",
+        "percent": 100,
+        "hz": 60
       }
     ],
     "creators": [
@@ -1235,6 +1235,7 @@
     "verifier": "SnackFiend002",
     "verification": "https://youtu.be/sdqjJ1c0Aeo",
     "percentToQualify": 100,
+    "showcase": "https://www.youtube.com/watch?v=pawduF6rUA8",
     "_id": "12",
     "rank": 44
   },
