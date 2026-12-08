@@ -180,10 +180,10 @@
     "author": "peshiko",
     "records": [
       {
-        "hz": 60,
-        "link": "https://www.youtube.com/watch?v=pE1nLvfKhJM&t=272s",
         "user": "SnackFiend002",
-        "percent": 100
+        "link": "https://www.youtube.com/watch?v=pE1nLvfKhJM&t=272s",
+        "percent": 100,
+        "hz": 60
       }
     ],
     "creators": [
@@ -193,7 +193,8 @@
     "password": "free Copyable",
     "verifier": "stasqq",
     "verification": "https://medal.tv/games/geometry-dash/clips/mY0OA3nd0aRXCpZ2Y?invite=cr-MSxkdWQsMjgxNzg3NzY0&v=103",
-    "percentToQualify": 100
+    "percentToQualify": 100,
+    "showcase": "https://www.youtube.com/watch?v=5eASqcXKLwM"
   },
   {
     "id": 145205121,
