@@ -3302,7 +3302,7 @@
   {
     "id": 136365277,
     "_id": "1774554174292",
-    "name": "DeFearMent ",
+    "name": "DeFearMent",
     "rank": 219,
     "author": "TheDiplomentic",
     "creators": [
@@ -3310,9 +3310,10 @@
       "CrisPy Dash"
     ],
     "password": "free Copyable",
-    "verifier": "TheDiplomentic ",
+    "verifier": "TheDiplomentic",
     "verification": "https://youtu.be/qYZ23dIw7gE?is=hQc4TOVTz5yAtrQs",
-    "percentToQualify": 100
+    "percentToQualify": 100,
+    "showcase": "https://www.youtube.com/watch?v=Iv3qIJuuYb0"
   },
   {
     "id": 136051846,
