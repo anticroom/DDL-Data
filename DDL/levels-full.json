@@ -1768,10 +1768,10 @@
     "author": "hogridergaming",
     "records": [
       {
-        "hz": 240,
-        "link": "https://www.youtube.com/watch?v=iHtwMhd-95E",
         "user": "Jpotww",
-        "percent": 100
+        "link": "https://www.youtube.com/watch?v=iHtwMhd-95E",
+        "percent": 100,
+        "hz": 240
       }
     ],
     "creators": [
@@ -1782,6 +1782,7 @@
     "verifier": "hogridergaming",
     "verification": "https://www.youtube.com/watch?v=Yv1sWhtOT2E",
     "percentToQualify": 68,
+    "showcase": "https://www.youtube.com/watch?v=dd1BjGV-Ddc",
     "_id": "97",
     "rank": 68
   },
