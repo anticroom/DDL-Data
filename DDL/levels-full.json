@@ -2289,52 +2289,58 @@
     "author": "hogridergaming",
     "records": [
       {
-        "hz": 60,
-        "link": "https://youtu.be/RBZtirt6kX4",
         "user": "WobluGD",
-        "percent": 100
+        "link": "https://youtu.be/RBZtirt6kX4",
+        "percent": 100,
+        "hz": 60
       },
       {
-        "hz": 240,
-        "link": "https://www.youtube.com/watch?v=qn-ZPJYaGDA",
         "user": "hogridergaming",
-        "percent": 100
+        "link": "https://www.youtube.com/watch?v=qn-ZPJYaGDA",
+        "percent": 100,
+        "hz": 240
       },
       {
-        "hz": 240,
-        "link": "https://www.youtube.com/watch?v=vk2io1XTaYc",
         "user": "Jpotww",
-        "percent": 100
+        "link": "https://www.youtube.com/watch?v=vk2io1XTaYc",
+        "percent": 100,
+        "hz": 240
       },
       {
-        "hz": 360,
-        "link": "https://youtu.be/W7YbNu-nj0s",
         "user": "MCM",
-        "percent": 100
+        "link": "https://youtu.be/W7YbNu-nj0s",
+        "percent": 100,
+        "hz": 360
       },
       {
-        "hz": 240,
-        "link": "https://medal.tv/games/geometry-dash/clips/mFa57jp9b-YU7uyXo?invite=cr-MSx1RHEsMjYwNTQ5MzQ5&v=88",
         "user": "appeldruif",
-        "percent": 100
+        "link": "https://medal.tv/games/geometry-dash/clips/mFa57jp9b-YU7uyXo?invite=cr-MSx1RHEsMjYwNTQ5MzQ5&v=88",
+        "percent": 100,
+        "hz": 240
       },
       {
-        "hz": 360,
-        "link": "https://youtu.be/l7pOKwVJ0sk",
         "user": "SatelliteLz",
-        "percent": 100
+        "link": "https://youtu.be/l7pOKwVJ0sk",
+        "percent": 100,
+        "hz": 360
       },
       {
-        "hz": 240,
-        "link": "https://youtu.be/s1mD9TKYuho",
         "user": "mmanzan",
-        "percent": 100
+        "link": "https://youtu.be/s1mD9TKYuho",
+        "percent": 100,
+        "hz": 240
       },
       {
-        "hz": 240,
-        "link": "https://youtu.be/JZ76ESeMBak",
         "user": "trappp",
-        "percent": 100
+        "link": "https://youtu.be/JZ76ESeMBak",
+        "percent": 100,
+        "hz": 240
+      },
+      {
+        "user": "pho",
+        "link": "https://www.youtube.com/watch?v=pZwGoCGQqBE",
+        "percent": 100,
+        "hz": 360
       }
     ],
     "creators": [
