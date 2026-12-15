@@ -3258,40 +3258,46 @@
     "author": "bekon",
     "records": [
       {
-        "hz": 480,
-        "link": "https://youtu.be/4VAjWSFsAXU",
         "user": "rochef",
-        "percent": 100
+        "link": "https://youtu.be/4VAjWSFsAXU",
+        "percent": 100,
+        "hz": 480
       },
       {
-        "hz": 237,
-        "link": "https://medal.tv/games/geometry-dash/clips/nqzTxHrK1UTaz7nLB?invite=cr-MSwyNFYsNzY2MjA5MTMw",
         "user": "shafikdabest",
-        "percent": 100
+        "link": "https://medal.tv/games/geometry-dash/clips/nqzTxHrK1UTaz7nLB?invite=cr-MSwyNFYsNzY2MjA5MTMw",
+        "percent": 100,
+        "hz": 237
       },
       {
-        "hz": 240,
-        "link": "https://www.youtube.com/watch?v=Wtde101uyKA",
         "user": "ItzLegendSTP",
-        "percent": 100
+        "link": "https://www.youtube.com/watch?v=Wtde101uyKA",
+        "percent": 100,
+        "hz": 240
       },
       {
-        "hz": 240,
-        "link": "https://www.youtube.com/watch?v=Mimy9WGAP1w",
         "user": "TheBaconSurvivor",
-        "percent": 100
+        "link": "https://www.youtube.com/watch?v=Mimy9WGAP1w",
+        "percent": 100,
+        "hz": 240
       },
       {
-        "hz": 600,
-        "link": "https://youtu.be/IeTCWsAFZe0",
         "user": "Obey",
-        "percent": 100
+        "link": "https://youtu.be/IeTCWsAFZe0",
+        "percent": 100,
+        "hz": 600
       },
       {
-        "hz": 240,
-        "link": "https://youtu.be/LyVVo_T0XZQ?si=ohNG3mKp_w6YvdN1",
         "user": "Blytys",
-        "percent": 100
+        "link": "https://youtu.be/LyVVo_T0XZQ?si=ohNG3mKp_w6YvdN1",
+        "percent": 100,
+        "hz": 240
+      },
+      {
+        "user": "appeldruif",
+        "link": "https://medal.tv/games/geometry-dash/clips/o7Eu4azn8tsLsRLae?invite=cr-MSx5TngsMjYwNTQ5MzQ5",
+        "percent": 100,
+        "hz": 360
       }
     ],
     "creators": [
