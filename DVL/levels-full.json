@@ -351,16 +351,16 @@
     "author": "Amethema",
     "records": [
       {
-        "hz": 60,
-        "link": "https://www.youtube.com/watch?v=PnSn7Uzqy-M&t=129s",
         "user": "SnackFiend002",
-        "percent": 100
+        "link": "https://www.youtube.com/watch?v=PnSn7Uzqy-M&t=129s",
+        "percent": 100,
+        "hz": 60
       },
       {
-        "hz": 600,
-        "link": "https://medal.tv/games/geometry-dash/clips/nBPJyx1X6OfKUd6I1?invite=cr-MSxSZ24sMjgxNzg3NzY0",
         "user": "stasqq",
-        "percent": 100
+        "link": "https://medal.tv/games/geometry-dash/clips/nBPJyx1X6OfKUd6I1?invite=cr-MSxSZ24sMjgxNzg3NzY0",
+        "percent": 100,
+        "hz": 600
       }
     ],
     "creators": [
@@ -371,7 +371,8 @@
     "password": "free Copyable",
     "verifier": "Amethema",
     "verification": "https://youtu.be/O0w4xL30PMU?si=BJJ8x2ERaPFVTk8h",
-    "percentToQualify": 100
+    "percentToQualify": 100,
+    "showcase": "https://youtu.be/jRLGWRA0rH8?si=-L-NCT3DT5aftAI7"
   },
   {
     "id": 135497807,
