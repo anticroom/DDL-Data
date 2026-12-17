@@ -5392,10 +5392,10 @@
     "author": "AddisXD",
     "records": [
       {
-        "hz": 240,
-        "link": "https://youtu.be/YMKdKuUmZfc?si=YWqEjYYDg29fx3NH",
         "user": "Rislum",
-        "percent": 100
+        "link": "https://youtu.be/YMKdKuUmZfc?si=YWqEjYYDg29fx3NH",
+        "percent": 100,
+        "hz": 240
       }
     ],
     "creators": [
@@ -5406,6 +5406,7 @@
     "verifier": "AddisXD",
     "verification": "https://youtu.be/WrGaBvGM6pM",
     "percentToQualify": 100,
+    "showcase": "https://youtu.be/SFoDEb2HFpc?si=bu_suIESIkhMsb-M",
     "_id": "89",
     "rank": 156
   },
