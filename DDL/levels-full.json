@@ -4486,10 +4486,10 @@
     "author": "TheBaconSurvivor",
     "records": [
       {
-        "hz": 480,
-        "link": "https://medal.tv/games/geometry-dash/clips/mX6SSdiYvqgm6WkT3?invite=cr-MSw5MVAsMjA1MTMxODQ5&v=92",
         "user": "Kyf4ri",
-        "percent": 100
+        "link": "https://medal.tv/games/geometry-dash/clips/mX6SSdiYvqgm6WkT3?invite=cr-MSw5MVAsMjA1MTMxODQ5&v=92",
+        "percent": 100,
+        "hz": 480
       }
     ],
     "creators": [
@@ -4498,7 +4498,8 @@
     "password": "free Copyable",
     "verifier": "TheBaconSurvivor",
     "verification": "https://youtu.be/aNAWzOJSBVs",
-    "percentToQualify": 100
+    "percentToQualify": 100,
+    "showcase": "https://youtu.be/2A4Owgyvr48?si=pUZqqAkfulkyQfpw"
   },
   {
     "id": 134592107,
