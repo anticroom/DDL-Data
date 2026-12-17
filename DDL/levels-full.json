@@ -2547,10 +2547,10 @@
     "author": "AlexRo2706",
     "records": [
       {
-        "hz": 240,
-        "link": "https://www.youtube.com/watch?v=G48BuNG0Xjw",
         "user": "Jpotww",
-        "percent": 100
+        "link": "https://www.youtube.com/watch?v=G48BuNG0Xjw",
+        "percent": 100,
+        "hz": 240
       }
     ],
     "creators": [
@@ -2560,7 +2560,8 @@
     "password": "free Copyable",
     "verifier": "Kyf4ri",
     "verification": "https://medal.tv/games/geometry-dash/clips/mjKAKndtVVuxXOfgd?invite=cr-MSxMWHMsMjA1MTMxODQ5&v=77",
-    "percentToQualify": 100
+    "percentToQualify": 100,
+    "showcase": "https://youtu.be/IvgsEwsBFAk?si=J3pBd6JiPq_W1e3p"
   },
   {
     "id": 147976509,
