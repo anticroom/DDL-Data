@@ -6337,34 +6337,34 @@
     "author": "V1xZy",
     "records": [
       {
-        "hz": 60,
-        "link": "https://www.youtube.com/watch?v=sLtZIV1tkfw",
         "user": "Vallufinland",
-        "percent": 100
+        "link": "https://www.youtube.com/watch?v=sLtZIV1tkfw",
+        "percent": 100,
+        "hz": 60
       },
       {
-        "hz": 60,
-        "link": "https://www.youtube.com/watch?v=zRd9fh9huYc",
         "user": "Obey",
-        "percent": 100
+        "link": "https://www.youtube.com/watch?v=zRd9fh9huYc",
+        "percent": 100,
+        "hz": 60
       },
       {
-        "hz": 60,
-        "link": "https://www.youtube.com/watch?v=Vsi_ELlpJ1c",
         "user": "sharkyga",
-        "percent": 100
+        "link": "https://www.youtube.com/watch?v=Vsi_ELlpJ1c",
+        "percent": 100,
+        "hz": 60
       },
       {
-        "hz": 480,
-        "link": "https://medal.tv/games/geometry-dash/clips/mhfujf1EiKeojCO4k?invite=cr-MSxkSlgsMjA1MTMxODQ5&v=68",
         "user": "kyf4ri",
-        "percent": 100
+        "link": "https://medal.tv/games/geometry-dash/clips/mhfujf1EiKeojCO4k?invite=cr-MSxkSlgsMjA1MTMxODQ5&v=68",
+        "percent": 100,
+        "hz": 480
       },
       {
-        "hz": 240,
-        "link": "https://youtu.be/BKuDaNXgJ5I",
         "user": "TheBaconSurvivor",
-        "percent": 100
+        "link": "https://youtu.be/BKuDaNXgJ5I",
+        "percent": 100,
+        "hz": 240
       }
     ],
     "creators": [
@@ -6375,6 +6375,7 @@
     "verifier": "V1xZy",
     "verification": "https://www.youtube.com/watch?v=udNQv0CxRso",
     "percentToQualify": 100,
+    "showcase": "https://youtu.be/YQ-HUaZGS04?si=8CPQFSkZ8ZQjuKmo",
     "_id": "25",
     "rank": 175
   },
