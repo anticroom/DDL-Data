@@ -1712,28 +1712,28 @@
     "author": "Valen193",
     "records": [
       {
-        "hz": 480,
-        "link": "https://medal.tv/games/geometry-dash/clips/mgploj3uq5XWPp2PH?invite=cr-MSxyUEssMjA1MTMxODQ5&v=81",
         "user": "kyf4ri",
-        "percent": 100
+        "link": "https://medal.tv/games/geometry-dash/clips/mgploj3uq5XWPp2PH?invite=cr-MSxyUEssMjA1MTMxODQ5&v=81",
+        "percent": 100,
+        "hz": 480
       },
       {
-        "hz": 240,
-        "link": "https://youtu.be/WKq-5zgMLcY?si=X2mBox6N_wr0KFn1&t=182",
         "user": "Rislum",
-        "percent": 100
+        "link": "https://youtu.be/WKq-5zgMLcY?si=X2mBox6N_wr0KFn1&t=182",
+        "percent": 100,
+        "hz": 240
       },
       {
-        "hz": 240,
-        "link": "https://youtu.be/8Miq7JxGNxo",
         "user": "Eskimi",
-        "percent": 100
+        "link": "https://youtu.be/8Miq7JxGNxo",
+        "percent": 100,
+        "hz": 240
       },
       {
-        "hz": 240,
-        "link": "https://youtu.be/8Anqym5UfAU",
         "user": "santiricca",
-        "percent": 100
+        "link": "https://youtu.be/8Anqym5UfAU",
+        "percent": 100,
+        "hz": 240
       }
     ],
     "creators": [
@@ -1744,6 +1744,7 @@
     "verifier": "Leandrix27",
     "verification": "https://youtu.be/d_zljKuP6PA?si=F1SzEU0Cw2NWvVfp",
     "percentToQualify": 65,
+    "showcase": "https://youtu.be/UQOETOe-9Ec?si=Wc0xQPqewWwZf9sk",
     "_id": "107",
     "rank": 65
   },
