@@ -547,10 +547,10 @@
     "author": "ANTICROOM",
     "records": [
       {
-        "hz": 60,
-        "link": "https://www.youtube.com/watch?v=H5tQrO1hNm0&t=348s",
         "user": "SnackFiend002",
-        "percent": 100
+        "link": "https://www.youtube.com/watch?v=H5tQrO1hNm0&t=348s",
+        "percent": 100,
+        "hz": 60
       }
     ],
     "creators": [
@@ -559,7 +559,8 @@
     "password": "free Copyable",
     "verifier": "MONKEFUNI",
     "verification": "https://youtu.be/oLMQaK9FHxk",
-    "percentToQualify": 100
+    "percentToQualify": 100,
+    "showcase": "https://youtu.be/cTMLdPGXAgo?si=z0ynrzsFTScLK6io"
   },
   {
     "id": 147682751,
