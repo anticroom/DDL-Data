@@ -570,16 +570,16 @@
     "author": "synactive gd",
     "records": [
       {
-        "hz": 100,
-        "link": "https://www.youtube.com/watch?v=k-GsRZxSWXE&t=80s",
         "user": "SnackFiend002",
-        "percent": 100
+        "link": "https://www.youtube.com/watch?v=k-GsRZxSWXE&t=80s",
+        "percent": 100,
+        "hz": 100
       },
       {
-        "hz": 100,
-        "link": "https://medal.tv/games/geometry-dash/clips/nCouX0QMrjFzpwUZP?invite=cr-MSxJalYsMjgxNzg3NzY0",
         "user": "stasqq",
-        "percent": 100
+        "link": "https://medal.tv/games/geometry-dash/clips/nCouX0QMrjFzpwUZP?invite=cr-MSxJalYsMjgxNzg3NzY0",
+        "percent": 100,
+        "hz": 100
       }
     ],
     "creators": [
@@ -590,7 +590,8 @@
     "password": "free Copyable",
     "verifier": "shafikdabest",
     "verification": "https://youtu.be/azVQZrKHGSo",
-    "percentToQualify": 100
+    "percentToQualify": 100,
+    "showcase": "https://youtu.be/gKSRkFqMZQE?si=S117Nx7Tlt2i-Ii5"
   },
   {
     "id": 136588531,
