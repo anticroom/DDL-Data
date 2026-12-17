@@ -6992,52 +6992,52 @@
     "author": "Dejvax",
     "records": [
       {
-        "hz": 60,
-        "link": "https://drive.google.com/file/d/1e_ZKHqxmIdLGTx2oUyD-4iQ4jXv3Rjf8/view?usp=sharing",
         "user": "WobluGD",
-        "percent": 100
+        "link": "https://drive.google.com/file/d/1e_ZKHqxmIdLGTx2oUyD-4iQ4jXv3Rjf8/view?usp=sharing",
+        "percent": 100,
+        "hz": 60
       },
       {
-        "hz": 240,
-        "link": "https://youtu.be/wkJ8tt0LNos",
         "user": "LeifY",
-        "percent": 100
+        "link": "https://youtu.be/wkJ8tt0LNos",
+        "percent": 100,
+        "hz": 240
       },
       {
-        "hz": 240,
-        "link": "https://www.youtube.com/live/P7UnH6Nbb6s?si=jPkjcbYsqz6WUr86",
         "user": "shafikdabest",
-        "percent": 100
+        "link": "https://www.youtube.com/live/P7UnH6Nbb6s?si=jPkjcbYsqz6WUr86",
+        "percent": 100,
+        "hz": 240
       },
       {
-        "hz": 60,
-        "link": "https://youtu.be/gtbNjRekFTg",
         "user": "monstafax",
-        "percent": 100
+        "link": "https://youtu.be/gtbNjRekFTg",
+        "percent": 100,
+        "hz": 60
       },
       {
-        "hz": 60,
-        "link": "https://youtu.be/kytpNf37MWA",
         "user": "rasvaninx",
-        "percent": 100
+        "link": "https://youtu.be/kytpNf37MWA",
+        "percent": 100,
+        "hz": 60
       },
       {
-        "hz": 144,
-        "link": "https://medal.tv/fr/games/geometry-dash/clips/mrRkwXEvTAgMGV_lJ?invite=cr-MSxVa3ksNDQ4NTIwNjc5&v=105",
         "user": "Maximax51lefortiche",
-        "percent": 100
+        "link": "https://medal.tv/fr/games/geometry-dash/clips/mrRkwXEvTAgMGV_lJ?invite=cr-MSxVa3ksNDQ4NTIwNjc5&v=105",
+        "percent": 100,
+        "hz": 144
       },
       {
-        "hz": 734,
-        "link": "https://youtu.be/Tf1mCb4YLhc?si=G3P0Xdupm5T5BgPN&t=294",
         "user": "Blytys",
-        "percent": 100
+        "link": "https://youtu.be/Tf1mCb4YLhc?si=G3P0Xdupm5T5BgPN&t=294",
+        "percent": 100,
+        "hz": 734
       },
       {
-        "hz": 120,
-        "link": "https://youtu.be/kdsQ-2EGxu0",
         "user": "Unnited",
-        "percent": 100
+        "link": "https://youtu.be/kdsQ-2EGxu0",
+        "percent": 100,
+        "hz": 120
       }
     ],
     "creators": [
@@ -7047,7 +7047,8 @@
     "password": "free Copyable",
     "verifier": "Kyf4ri",
     "verification": "https://medal.tv/games/geometry-dash/clips/mi3JMMJgoS9KAbT9u?invite=cr-MSxIa2QsMjA1MTMxODQ5&v=90",
-    "percentToQualify": 100
+    "percentToQualify": 100,
+    "showcase": "https://youtu.be/0dJA-UNgstg?si=vvaDM7DrdIs4Alsg"
   },
   {
     "id": 141205450,
