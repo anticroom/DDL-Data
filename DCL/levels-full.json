@@ -1095,70 +1095,70 @@
     "author": "LumenGD",
     "records": [
       {
-        "hz": 60,
-        "link": "https://medal.tv/games/geometry-dash/clips/mWpDx0jaWOmMmfz3U?invite=cr-MSxtM2UsNDUxNjUwNjEz&v=12",
         "user": "bekon",
-        "percent": 100
+        "link": "https://medal.tv/games/geometry-dash/clips/mWpDx0jaWOmMmfz3U?invite=cr-MSxtM2UsNDUxNjUwNjEz&v=12",
+        "percent": 100,
+        "hz": 60
       },
       {
-        "hz": 60,
-        "link": "https://medal.tv/games/geometry-dash/clips/mWLM2bh5WHTRd5z9c?invite=cr-MSxGMUssMjgxNzg3NzY0&v=12",
         "user": "stasqq",
-        "percent": 100
+        "link": "https://medal.tv/games/geometry-dash/clips/mWLM2bh5WHTRd5z9c?invite=cr-MSxGMUssMjgxNzg3NzY0&v=12",
+        "percent": 100,
+        "hz": 60
       },
       {
-        "hz": 60,
-        "link": "https://youtu.be/I3D9iyq8n7o",
         "user": "Carus",
-        "percent": 100
+        "link": "https://youtu.be/I3D9iyq8n7o",
+        "percent": 100,
+        "hz": 60
       },
       {
-        "hz": 60,
-        "link": "https://medal.tv/games/geometry-dash/clips/n55EyGx7R6U2Lu_xA?invite=cr-MSw2NWssNDg3NzgyMzIx",
         "user": "michulek",
-        "percent": 100
+        "link": "https://medal.tv/games/geometry-dash/clips/n55EyGx7R6U2Lu_xA?invite=cr-MSw2NWssNDg3NzgyMzIx",
+        "percent": 100,
+        "hz": 60
       },
       {
-        "hz": 60,
-        "link": "https://www.youtube.com/watch?v=WbqWCt2OoH4",
         "user": "Rislum",
-        "percent": 100
+        "link": "https://www.youtube.com/watch?v=WbqWCt2OoH4",
+        "percent": 100,
+        "hz": 60
       },
       {
-        "hz": 60,
-        "link": "https://youtu.be/irAhDiSwbvg?si=DFZ0TY81HDZnNyXE",
         "user": "trappp",
-        "percent": 100
+        "link": "https://youtu.be/irAhDiSwbvg?si=DFZ0TY81HDZnNyXE",
+        "percent": 100,
+        "hz": 60
       },
       {
-        "hz": 60,
-        "link": "https://youtu.be/D2PstC2ANak",
         "user": "MONKEFUNI",
-        "percent": 100
+        "link": "https://youtu.be/D2PstC2ANak",
+        "percent": 100,
+        "hz": 60
       },
       {
-        "hz": 60,
-        "link": "https://youtu.be/eLJDrw41DSo?t=42",
         "user": "Eskimi",
-        "percent": 100
+        "link": "https://youtu.be/eLJDrw41DSo?t=42",
+        "percent": 100,
+        "hz": 60
       },
       {
-        "hz": 60,
-        "link": "https://youtu.be/JIj-skFGANQ",
         "user": "tayz",
-        "percent": 100
+        "link": "https://youtu.be/JIj-skFGANQ",
+        "percent": 100,
+        "hz": 60
       },
       {
-        "hz": 60,
-        "link": "https://youtu.be/lTXQ3dJtTF8?si=Kxsktdyfd0oj7467",
         "user": "kiruelia",
-        "percent": 100
+        "link": "https://youtu.be/lTXQ3dJtTF8?si=Kxsktdyfd0oj7467",
+        "percent": 100,
+        "hz": 60
       },
       {
-        "hz": 60,
-        "link": "https://medal.tv/games/geometry-dash/clips/nQ4LFAAJjBHAb8y4H?invite=cr-MSxOZ3gsNzMwNDg4Mjcx",
         "user": "TeenHydra",
-        "percent": 100
+        "link": "https://medal.tv/games/geometry-dash/clips/nQ4LFAAJjBHAb8y4H?invite=cr-MSxOZ3gsNzMwNDg4Mjcx",
+        "percent": 100,
+        "hz": 60
       }
     ],
     "creators": [
@@ -1167,7 +1167,8 @@
     "password": "free Copyable",
     "verifier": "maxf",
     "verification": "https://youtu.be/OSbBuyOy5Fo",
-    "percentToQualify": 100
+    "percentToQualify": 100,
+    "showcase": "https://youtu.be/b4cNriDz58U?si=kcRrTXiQQqSea5l5"
   },
   {
     "id": 137975116,
