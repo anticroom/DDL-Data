@@ -556,22 +556,22 @@
     "author": "Kyf4ri",
     "records": [
       {
-        "hz": 240,
-        "link": "https://www.youtube.com/watch?v=Jd2lfh1WeZo",
         "user": "purifyy",
-        "percent": 100
+        "link": "https://www.youtube.com/watch?v=Jd2lfh1WeZo",
+        "percent": 100,
+        "hz": 240
       },
       {
-        "hz": 240,
-        "link": "https://youtu.be/p3kym3BaWa8",
         "user": "AeroGD",
-        "percent": 100
+        "link": "https://youtu.be/p3kym3BaWa8",
+        "percent": 100,
+        "hz": 240
       },
       {
-        "hz": 240,
-        "link": "https://youtu.be/lnhjtBKWeMY",
         "user": "Eskimi",
-        "percent": 100
+        "link": "https://youtu.be/lnhjtBKWeMY",
+        "percent": 100,
+        "hz": 240
       }
     ],
     "creators": [
@@ -582,6 +582,7 @@
     "verifier": "Kyf4ri",
     "verification": "https://medal.tv/games/geometry-dash/clips/maCzhg5QPVPCua6P0/spok?invite=cr-MSxZODYsMjA1MTMxODQ5LA",
     "percentToQualify": 72,
+    "showcase": "https://youtu.be/n-mQH9EWRSA?si=kaeqwE6z9fa9IP6w",
     "_id": "123",
     "rank": 25
   },
