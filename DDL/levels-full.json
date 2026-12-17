@@ -411,28 +411,28 @@
     "author": "sharkyga",
     "records": [
       {
-        "hz": 240,
-        "link": "https://www.youtube.com/watch?v=OMPpUApuNNc",
         "user": "SunKen",
-        "percent": 100
+        "link": "https://www.youtube.com/watch?v=OMPpUApuNNc",
+        "percent": 100,
+        "hz": 240
       },
       {
-        "hz": 480,
-        "link": "https://youtu.be/MV1ytbEC4_Q",
         "user": "Kyf4ri",
-        "percent": 100
+        "link": "https://youtu.be/MV1ytbEC4_Q",
+        "percent": 100,
+        "hz": 480
       },
       {
-        "hz": 240,
-        "link": "https://youtu.be/qVP82BAQA14",
         "user": "Eskimi",
-        "percent": 100
+        "link": "https://youtu.be/qVP82BAQA14",
+        "percent": 100,
+        "hz": 240
       },
       {
-        "hz": 240,
-        "link": "https://youtu.be/mBtLWNnyKLU",
         "user": "windowentity",
-        "percent": 100
+        "link": "https://youtu.be/mBtLWNnyKLU",
+        "percent": 100,
+        "hz": 240
       }
     ],
     "creators": [
@@ -443,6 +443,7 @@
     "verifier": "sharkyga",
     "verification": "https://www.youtube.com/watch?v=p1eAUSDDCK8",
     "percentToQualify": 72,
+    "showcase": "https://youtu.be/nWiMwrmIaGM?si=yDJeop0n31zqHIq3",
     "_id": "5",
     "rank": 19
   },
