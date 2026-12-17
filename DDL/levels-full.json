@@ -4382,16 +4382,16 @@
     "author": "Rislum",
     "records": [
       {
-        "hz": 480,
-        "link": "https://youtu.be/mRCtEKVfzIc",
         "user": "luvo",
-        "percent": 100
+        "link": "https://youtu.be/mRCtEKVfzIc",
+        "percent": 100,
+        "hz": 480
       },
       {
-        "hz": 180,
-        "link": "https://youtu.be/32iCE1SS94k",
         "user": "2Bros Super Gaming",
-        "percent": 100
+        "link": "https://youtu.be/32iCE1SS94k",
+        "percent": 100,
+        "hz": 180
       }
     ],
     "creators": [
@@ -4401,7 +4401,8 @@
     "password": "free Copyable",
     "verifier": "Rislum",
     "verification": "https://youtu.be/O_zC4x10Rps",
-    "percentToQualify": 100
+    "percentToQualify": 100,
+    "showcase": "https://youtu.be/iAcJ4TDrrwI?si=QjfE3doxRXedprEF"
   },
   {
     "id": 134620586,
