@@ -2409,28 +2409,28 @@
     "author": "Jpotww",
     "records": [
       {
-        "hz": 60,
-        "link": "https://medal.tv/games/geometry-dash/clips/mSlEwtScQV3XB9SZY?invite=cr-MSxLd0MsMzY1ODAwNzU5&v=73",
         "user": "Bxrry",
-        "percent": 100
+        "link": "https://medal.tv/games/geometry-dash/clips/mSlEwtScQV3XB9SZY?invite=cr-MSxLd0MsMzY1ODAwNzU5&v=73",
+        "percent": 100,
+        "hz": 60
       },
       {
-        "hz": 480,
-        "link": "https://youtu.be/qFduFaHuNmI",
         "user": "AdurGMD",
-        "percent": 100
+        "link": "https://youtu.be/qFduFaHuNmI",
+        "percent": 100,
+        "hz": 480
       },
       {
-        "hz": 480,
-        "link": "https://youtu.be/-pR7dzBLsA0",
         "user": "Flightflig",
-        "percent": 100
+        "link": "https://youtu.be/-pR7dzBLsA0",
+        "percent": 100,
+        "hz": 480
       },
       {
-        "hz": 480,
-        "link": "https://www.youtube.com/watch?v=q8zk0VEiHHg",
         "user": "bekon",
-        "percent": 100
+        "link": "https://www.youtube.com/watch?v=q8zk0VEiHHg",
+        "percent": 100,
+        "hz": 480
       }
     ],
     "creators": [
@@ -2440,7 +2440,8 @@
     "password": "free Copyable",
     "verifier": "Jpotww",
     "verification": "https://www.youtube.com/watch?v=R-MVF5_dh0E",
-    "percentToQualify": 100
+    "percentToQualify": 100,
+    "showcase": "https://youtu.be/k7lnqwhIcvw?si=UhURaGygxOkqgg1y"
   },
   {
     "id": 135449186,
