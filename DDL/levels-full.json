@@ -1269,10 +1269,10 @@
     "author": "spookibii",
     "records": [
       {
-        "hz": 240,
-        "link": "https://www.youtube.com/watch?v=zSeExNQ7w7A",
         "user": "Rislum",
-        "percent": 100
+        "link": "https://www.youtube.com/watch?v=zSeExNQ7w7A",
+        "percent": 100,
+        "hz": 240
       }
     ],
     "creators": [
@@ -1283,6 +1283,7 @@
     "verifier": "spookibii",
     "verification": "https://youtu.be/-C19fhcc4Do",
     "percentToQualify": 67,
+    "showcase": "https://youtu.be/I6Ece-3fZqE?si=eiDv1DtTVRsD4s7r",
     "_id": "100",
     "rank": 48
   },
