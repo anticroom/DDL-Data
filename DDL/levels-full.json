@@ -482,16 +482,16 @@
     "author": "ZertroX",
     "records": [
       {
-        "hz": 360,
-        "link": "https://youtu.be/DQo09YqGjdM",
         "user": "Henral",
-        "percent": 100
+        "link": "https://youtu.be/DQo09YqGjdM",
+        "percent": 100,
+        "hz": 360
       },
       {
-        "hz": 240,
-        "link": "https://youtu.be/gFj7_f2qy80",
         "user": "OverDozichGD",
-        "percent": 100
+        "link": "https://youtu.be/gFj7_f2qy80",
+        "percent": 100,
+        "hz": 240
       }
     ],
     "creators": [
@@ -502,6 +502,7 @@
     "verifier": "ZertroX",
     "verification": "https://www.youtube.com/watch?v=rcVLfI7dQys",
     "percentToQualify": 62,
+    "showcase": "https://youtu.be/5nXZOxf6QBg?si=xMdzon99RV9DveD0",
     "_id": "6",
     "rank": 22
   },
