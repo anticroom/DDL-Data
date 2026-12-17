@@ -6127,28 +6127,28 @@
     "author": "Taublix",
     "records": [
       {
-        "hz": 240,
-        "link": "https://medal.tv/games/geometry-dash/clips/mak7zqE2wbMeaux7b?invite=cr-MSxMaUIsMjA1MTMxODQ5&v=106",
         "user": "Kyf4ri",
-        "percent": 100
+        "link": "https://medal.tv/games/geometry-dash/clips/mak7zqE2wbMeaux7b?invite=cr-MSxMaUIsMjA1MTMxODQ5&v=106",
+        "percent": 100,
+        "hz": 240
       },
       {
-        "hz": 480,
-        "link": "https://youtu.be/ifqzUBkrZLo",
         "user": "luvo",
-        "percent": 100
+        "link": "https://youtu.be/ifqzUBkrZLo",
+        "percent": 100,
+        "hz": 480
       },
       {
-        "hz": 360,
-        "link": "https://youtu.be/_nKx1glTolI",
         "user": "Bobsthirdacount",
-        "percent": 100
+        "link": "https://youtu.be/_nKx1glTolI",
+        "percent": 100,
+        "hz": 360
       },
       {
-        "hz": 240,
-        "link": "https://youtu.be/ByvJHAk6VtI?si=ewUEYoeElQheDMXK&t=440",
         "user": "Rislum",
-        "percent": 100
+        "link": "https://youtu.be/ByvJHAk6VtI?si=ewUEYoeElQheDMXK&t=440",
+        "percent": 100,
+        "hz": 240
       }
     ],
     "creators": [
@@ -6159,6 +6159,7 @@
     "verifier": "Taublix",
     "verification": "https://www.youtube.com/watch?v=tS3j9vo__D8",
     "percentToQualify": 100,
+    "showcase": "https://youtu.be/efpDiH1ao1s?si=rOGu-2xr6g1Su--O",
     "_id": "72",
     "rank": 167
   },
