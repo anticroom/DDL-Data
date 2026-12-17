@@ -10322,28 +10322,28 @@
     "author": "Dhafin",
     "records": [
       {
-        "hz": 480,
-        "link": "https://youtu.be/Wyr2XDXJg-M",
         "user": "luvo",
-        "percent": 100
+        "link": "https://youtu.be/Wyr2XDXJg-M",
+        "percent": 100,
+        "hz": 480
       },
       {
-        "hz": 60,
-        "link": "https://medal.tv/games/geometry-dash/clips/mqQvm9JhSIHTLK5o7?invite=cr-MSxFSWssNTg0MzAzMDg1&v=68",
         "user": "150IQPlayer",
-        "percent": 100
+        "link": "https://medal.tv/games/geometry-dash/clips/mqQvm9JhSIHTLK5o7?invite=cr-MSxFSWssNTg0MzAzMDg1&v=68",
+        "percent": 100,
+        "hz": 60
       },
       {
-        "hz": 120,
-        "link": "https://www.youtube.com/watch?v=0Ovc0LhVgVQ",
         "user": "Unnited",
-        "percent": 100
+        "link": "https://www.youtube.com/watch?v=0Ovc0LhVgVQ",
+        "percent": 100,
+        "hz": 120
       },
       {
-        "hz": 60,
-        "link": "https://youtu.be/YGGn5wiGESE",
         "user": "StumbonGD",
-        "percent": 100
+        "link": "https://youtu.be/YGGn5wiGESE",
+        "percent": 100,
+        "hz": 60
       }
     ],
     "creators": [
@@ -10353,7 +10353,8 @@
     "password": "free Copyable",
     "verifier": "shafikdabest",
     "verification": "https://www.youtube.com/live/5nO7gX6kur4?si=UXldQe6lF1tAtpMQ",
-    "percentToQualify": 100
+    "percentToQualify": 100,
+    "showcase": "https://youtu.be/pYYao56UXcc?si=MtJN28bUlFVXwbU6"
   },
   {
     "id": 133085872,
