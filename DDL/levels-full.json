@@ -1933,52 +1933,52 @@
     "author": "Microwave54",
     "records": [
       {
-        "hz": 480,
-        "link": "https://medal.tv/games/geometry-dash/clips/mbTDJ5aThmUHuQpB3/spok?invite=cr-MSxrTlksMjA1MTMxODQ5LA",
         "user": "Kyf4ri",
-        "percent": 100
+        "link": "https://medal.tv/games/geometry-dash/clips/mbTDJ5aThmUHuQpB3/spok?invite=cr-MSxrTlksMjA1MTMxODQ5LA",
+        "percent": 100,
+        "hz": 480
       },
       {
-        "hz": 240,
-        "link": "https://www.youtube.com/watch?v=QI1tNIBuYHc",
         "user": "MrShark",
-        "percent": 100
+        "link": "https://www.youtube.com/watch?v=QI1tNIBuYHc",
+        "percent": 100,
+        "hz": 240
       },
       {
-        "hz": 360,
-        "link": "https://youtu.be/5FIjk13JRzo",
         "user": "Syl",
-        "percent": 100
+        "link": "https://youtu.be/5FIjk13JRzo",
+        "percent": 100,
+        "hz": 360
       },
       {
-        "hz": 75,
-        "link": "https://www.youtube.com/watch?v=-bqtFx50HNg",
         "user": "Shando94",
-        "percent": 100
+        "link": "https://www.youtube.com/watch?v=-bqtFx50HNg",
+        "percent": 100,
+        "hz": 75
       },
       {
-        "hz": 60,
-        "link": "https://www.youtube.com/watch?v=Xfu0hgKnnp0",
         "user": "EmilioMadrugaR",
-        "percent": 100
+        "link": "https://www.youtube.com/watch?v=Xfu0hgKnnp0",
+        "percent": 100,
+        "hz": 60
       },
       {
-        "hz": 240,
-        "link": "https://youtu.be/WORKNZHTZjo",
         "user": "Rislum",
-        "percent": 100
+        "link": "https://youtu.be/WORKNZHTZjo",
+        "percent": 100,
+        "hz": 240
       },
       {
-        "hz": 165,
-        "link": "https://youtu.be/TBXwoRnOCAc?t=155",
         "user": "Eskimi",
-        "percent": 100
+        "link": "https://youtu.be/TBXwoRnOCAc?t=155",
+        "percent": 100,
+        "hz": 165
       },
       {
-        "hz": 120,
-        "link": "https://www.youtube.com/watch?v=vX3s4GZP-rw",
         "user": "Unnited",
-        "percent": 100
+        "link": "https://www.youtube.com/watch?v=vX3s4GZP-rw",
+        "percent": 100,
+        "hz": 120
       }
     ],
     "creators": [
@@ -1989,6 +1989,7 @@
     "verifier": "Microwave54",
     "verification": "https://youtu.be/nSsFHdHazpU",
     "percentToQualify": 75,
+    "showcase": "https://youtu.be/_QGzNGmMag4?si=BB9aMfNoORluTRtZ",
     "_id": "61",
     "rank": 76
   },
