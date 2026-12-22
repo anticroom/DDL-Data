@@ -2022,10 +2022,10 @@
     "author": "Anticroom",
     "records": [
       {
-        "hz": 720,
-        "link": "https://youtu.be/cFEq-VpZguU",
         "user": "invisibleturkmen",
-        "percent": 100
+        "link": "https://youtu.be/cFEq-VpZguU",
+        "percent": 100,
+        "hz": 720
       }
     ],
     "creators": [
@@ -2034,7 +2034,7 @@
     "password": "free Copyable",
     "verifier": "anticroom",
     "verification": "https://youtu.be/Owht6h62JBg",
-    "percentToQualify": 76
+    "percentToQualify": 100
   },
   {
     "id": 133634736,
