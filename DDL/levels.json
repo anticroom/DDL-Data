@@ -972,23 +972,6 @@
     "percentToQualify": 78
   },
   {
-    "id": 136612848,
-    "_id": "1774802992",
-    "name": "COTTON CANDY DDL",
-    "rank": 62,
-    "author": "MONKEFUNI",
-    "creators": [
-      "MONKEFUNI",
-      "ANTIPRIME",
-      "SYNACTIVE GD"
-    ],
-    "password": "free Copyable",
-    "verifier": "MONKEFUNI",
-    "verification": "https://youtu.be/UAmCRdLjNPk",
-    "percentToQualify": 100,
-    "showcase": "https://www.youtube.com/watch?v=7unTcCJ_2NM"
-  },
-  {
     "name": "SS Nerve Control Cha",
     "id": 151540189,
     "author": "Bobsthirdaccount",
@@ -1002,14 +985,14 @@
     "password": "free Copyable",
     "note": null,
     "_id": "1774554174338",
-    "rank": 63
+    "rank": 62
   },
   {
     "id": 151610617,
     "_id": "1774554174334",
     "name": "fukkiretament",
     "note": null,
-    "rank": 64,
+    "rank": 63,
     "author": "Commentary",
     "creators": [
       "Commentary"
@@ -1024,7 +1007,7 @@
     "id": 136914492,
     "_id": "1775492205",
     "name": "Tetranouement",
-    "rank": 65,
+    "rank": 64,
     "author": "y_889",
     "creators": [
       "y_889",
@@ -1049,13 +1032,13 @@
     "percentToQualify": 65,
     "showcase": "https://youtu.be/UQOETOe-9Ec?si=Wc0xQPqewWwZf9sk",
     "_id": "107",
-    "rank": 66
+    "rank": 65
   },
   {
     "id": 145993241,
     "_id": "1785628923",
     "name": "MaybeDenouementThing",
-    "rank": 67,
+    "rank": 66,
     "author": "iNubble",
     "creators": [
       "iNubble",
@@ -1070,7 +1053,7 @@
     "id": 138734724,
     "_id": "1777741654",
     "name": "Myonouement",
-    "rank": 68,
+    "rank": 67,
     "author": "Eighteenstone5",
     "creators": [
       "Eighteenstone5"
@@ -1084,7 +1067,7 @@
     "id": 135760261,
     "_id": "1773802803919",
     "name": "Convulsing Lightment",
-    "rank": 69,
+    "rank": 68,
     "author": "Yerylik",
     "creators": [
       "Yerylik",
@@ -1109,13 +1092,13 @@
     "percentToQualify": 68,
     "showcase": "https://www.youtube.com/watch?v=dd1BjGV-Ddc",
     "_id": "97",
-    "rank": 70
+    "rank": 69
   },
   {
     "id": 139850885,
     "_id": "1780865171",
     "name": "NecroemenX",
-    "rank": 71,
+    "rank": 70,
     "author": "Blytys/Namtar",
     "creators": [
       "Blytys/Namtar"
@@ -1130,7 +1113,7 @@
     "_id": "1774554174330",
     "name": "denouexty",
     "note": null,
-    "rank": 72,
+    "rank": 71,
     "author": "windowentity",
     "creators": [
       "windowentity",
@@ -1146,7 +1129,7 @@
     "id": 137697849,
     "_id": "1775682585",
     "name": "Reverencoument",
-    "rank": 73,
+    "rank": 72,
     "author": "marvelatber",
     "creators": [
       "marvelatber",
@@ -1161,7 +1144,7 @@
     "id": 141250571,
     "_id": "1781381869",
     "name": "duelo maestrument (solo)",
-    "rank": 74,
+    "rank": 73,
     "author": "beej31",
     "creators": [
       "beej31",
@@ -1177,7 +1160,7 @@
     "_id": "1774554174312",
     "name": "DenknownX2Ment",
     "note": null,
-    "rank": 75,
+    "rank": 74,
     "author": "X (whentheit)",
     "creators": [
       "X (whentheit)"
@@ -1201,13 +1184,13 @@
     "percentToQualify": 100,
     "showcase": "https://youtu.be/_QGzNGmMag4?si=BB9aMfNoORluTRtZ",
     "_id": "61",
-    "rank": 76
+    "rank": 75
   },
   {
     "id": 136740301,
     "_id": "1774802949",
     "name": "POINTIERDENOUEMENT",
-    "rank": 77,
+    "rank": 76,
     "author": "monstafax",
     "creators": [
       "monstafax",
@@ -1222,7 +1205,7 @@
     "id": 139025215,
     "_id": "1777251593",
     "name": "Blindouement",
-    "rank": 78,
+    "rank": 77,
     "author": "Anticroom",
     "creators": [
       "Anticroom"
@@ -1245,14 +1228,14 @@
     "verification": "https://www.youtube.com/watch?v=YIlBbvF76Co",
     "percentToQualify": 100,
     "_id": "69",
-    "rank": 79
+    "rank": 78
   },
   {
     "id": 149162682,
     "_id": "1774554174323",
     "name": "8o denouxement",
     "note": null,
-    "rank": 80,
+    "rank": 79,
     "author": "windowentity",
     "creators": [
       "windowentity",
@@ -1276,7 +1259,7 @@
     "verification": "https://youtu.be/Ev63g4TlB7A",
     "percentToQualify": 100,
     "_id": "128",
-    "rank": 81
+    "rank": 80
   },
   {
     "id": 133381989,
@@ -1292,7 +1275,7 @@
     "percentToQualify": 100,
     "showcase": "https://youtu.be/VLwwGCUBxgU?si=4CZ2qJT4FsvsMyZF",
     "_id": "60",
-    "rank": 82
+    "rank": 81
   },
   {
     "id": 133176836,
@@ -1307,14 +1290,14 @@
     "verification": "https://www.youtube.com/watch?v=71uErLqF4Ic",
     "percentToQualify": 100,
     "_id": "130",
-    "rank": 83
+    "rank": 82
   },
   {
     "id": 148500576,
     "_id": "1774554174315",
     "name": "SemiQuanuement",
     "note": null,
-    "rank": 84,
+    "rank": 83,
     "author": "Blytys",
     "creators": [
       "Blytys"
@@ -1328,7 +1311,7 @@
     "id": 145299603,
     "_id": "1785100732",
     "name": "Singularement",
-    "rank": 85,
+    "rank": 84,
     "author": "DrewJourneyy",
     "creators": [
       "DrewJourneyy"
@@ -1351,7 +1334,7 @@
     "verification": "https://medal.tv/games/geometry-dash/clips/mb0DGs2ml3JkQ8FII/spok?invite=cr-MSxUTkUsMjA1MTMxODQ5LA",
     "percentToQualify": 100,
     "_id": "124",
-    "rank": 86
+    "rank": 85
   },
   {
     "id": 133443238,
@@ -1367,13 +1350,13 @@
     "verification": "https://youtu.be/qeucNzHkp7U?si=n8Uyaai9ep_m6tw8",
     "percentToQualify": 100,
     "_id": "56",
-    "rank": 87
+    "rank": 86
   },
   {
     "id": 135945718,
     "_id": "1774304518756",
     "name": "Mizument",
-    "rank": 88,
+    "rank": 87,
     "author": "Jpot1",
     "creators": [
       "Jpot1",
@@ -1397,13 +1380,13 @@
     "verification": "https://youtu.be/tB6_1quVx4M",
     "percentToQualify": 100,
     "_id": "87",
-    "rank": 89
+    "rank": 88
   },
   {
     "id": 139857778,
     "_id": "1780864934",
     "name": "Me Lin A Ment",
-    "rank": 90,
+    "rank": 89,
     "author": "appeldruif",
     "creators": [
       "appeldruif",
@@ -1418,7 +1401,7 @@
     "id": 139619198,
     "_id": "1780851419",
     "name": "BRUTALMENT",
-    "rank": 91,
+    "rank": 90,
     "author": "Jpotww",
     "creators": [
       "Jpotww",
@@ -1434,7 +1417,7 @@
     "id": 135449186,
     "_id": "1773801507423",
     "name": "trollenouement level",
-    "rank": 92,
+    "rank": 91,
     "author": "Arekushi14",
     "creators": [
       "Arekushi14",
@@ -1451,7 +1434,7 @@
     "id": 136220946,
     "_id": "1774801984",
     "name": "Denougupen Circles",
-    "rank": 93,
+    "rank": 92,
     "author": "SogggyBoi",
     "creators": [
       "SogggyBoi",
@@ -1466,7 +1449,7 @@
     "id": 135196630,
     "_id": "1773498440234",
     "name": "sweaternouement",
-    "rank": 94,
+    "rank": 93,
     "author": "AlexRo2706",
     "creators": [
       "AlexRo2706",
@@ -1483,7 +1466,7 @@
     "_id": "1774554174304",
     "name": "Denouement Beecat",
     "note": null,
-    "rank": 95,
+    "rank": 94,
     "author": "CelestialCat",
     "creators": [
       "CelestialCat"
@@ -1498,7 +1481,7 @@
     "_id": "1774554174329",
     "name": "stereo loopuement",
     "note": null,
-    "rank": 96,
+    "rank": 95,
     "author": "mmanzan",
     "creators": [
       "mmanzan"
@@ -1522,14 +1505,14 @@
     "percentToQualify": 100,
     "showcase": "https://www.youtube.com/watch?v=Mnq-hGGWxpA",
     "_id": "16",
-    "rank": 97
+    "rank": 96
   },
   {
     "id": 148468213,
     "_id": "1774554174314",
     "name": "Duosignalment",
     "note": null,
-    "rank": 98,
+    "rank": 97,
     "author": "marvelatber",
     "creators": [
       "marvelatber",
@@ -1545,7 +1528,7 @@
     "id": 135916089,
     "_id": "1774209096283",
     "name": "AngeliMent",
-    "rank": 99,
+    "rank": 98,
     "author": "monthmai",
     "creators": [
       "monthmai"
@@ -1559,7 +1542,7 @@
     "id": 135646456,
     "_id": "1774304548773",
     "name": "Denouebawamba",
-    "rank": 100,
+    "rank": 99,
     "author": "TeenHydra",
     "creators": [
       "TeenHydra",
@@ -1575,7 +1558,7 @@
     "_id": "1774554174299",
     "name": "BACKON",
     "note": null,
-    "rank": 101,
+    "rank": 100,
     "author": "BEKON",
     "creators": [
       "BEKON",
@@ -1591,7 +1574,7 @@
     "id": 136339914,
     "_id": "1774803161",
     "name": "DeNullMent",
-    "rank": 102,
+    "rank": 101,
     "author": "TeenHydra",
     "creators": [
       "TeenHydra",
@@ -1608,7 +1591,7 @@
     "id": 144914174,
     "_id": "1784172287",
     "name": "Quintiphoboment",
-    "rank": 103,
+    "rank": 102,
     "author": "turkey887766",
     "creators": [
       "turkey887766",
@@ -1624,7 +1607,7 @@
     "id": 145699464,
     "_id": "1785101046",
     "name": "sekon bex",
-    "rank": 104,
+    "rank": 103,
     "author": "bekon",
     "creators": [
       "bekon",
@@ -1639,7 +1622,7 @@
     "id": 144882578,
     "_id": "1784477733",
     "name": "NBinarySonicwavement",
-    "rank": 105,
+    "rank": 104,
     "author": "DirpyDolphin13",
     "creators": [
       "DirpyDolphin13",
@@ -1655,7 +1638,7 @@
     "_id": "1774554174301",
     "name": "ncat practicement",
     "note": null,
-    "rank": 106,
+    "rank": 105,
     "author": "MONKEFUNI",
     "creators": [
       "MONKEFUNI",
@@ -1672,7 +1655,7 @@
     "_id": "1774554174328",
     "name": "Quanment",
     "note": null,
-    "rank": 107,
+    "rank": 106,
     "author": "bekon",
     "creators": [
       "bekon"
@@ -1695,7 +1678,7 @@
     "verification": "https://youtu.be/D6WzDsiI1f8",
     "percentToQualify": 100,
     "_id": "126",
-    "rank": 108
+    "rank": 107
   },
   {
     "id": 131882296,
@@ -1710,14 +1693,14 @@
     "verification": "https://www.youtube.com/watch?v=FCzWNXh1rUQ",
     "percentToQualify": 100,
     "_id": "18",
-    "rank": 109
+    "rank": 108
   },
   {
     "id": 147854204,
     "_id": "1774554174302",
     "name": "denorauchkammer",
     "note": null,
-    "rank": 110,
+    "rank": 109,
     "author": "bekon",
     "creators": [
       "bekon",
@@ -1733,7 +1716,7 @@
     "_id": "1774554174320",
     "name": "RobTop Travelment",
     "note": null,
-    "rank": 111,
+    "rank": 110,
     "author": "swifticat",
     "creators": [
       "swifticat",
@@ -1748,7 +1731,7 @@
     "id": 143651216,
     "_id": "1783187474",
     "name": "SKIBIDI MENT SUIIIII",
-    "rank": 112,
+    "rank": 111,
     "author": "turkey887766",
     "creators": [
       "turkey887766",
@@ -1763,7 +1746,7 @@
     "id": 138471632,
     "_id": "1776634034",
     "name": "Smelly Efnouement",
-    "rank": 113,
+    "rank": 112,
     "author": "rRobert_01",
     "creators": [
       "rRobert_01"
@@ -1777,7 +1760,7 @@
     "id": 136889318,
     "_id": "1775492763",
     "name": "Denouement Syndromed",
-    "rank": 114,
+    "rank": 113,
     "author": "hogridergaming",
     "creators": [
       "hogridergaming",
@@ -1803,7 +1786,24 @@
     "verification": "https://youtu.be/ntBzKNzDFrk",
     "percentToQualify": 100,
     "_id": "82",
-    "rank": 115
+    "rank": 114
+  },
+  {
+    "id": 136612848,
+    "_id": "1774802992",
+    "name": "COTTON CANDY DDL",
+    "rank": 115,
+    "author": "MONKEFUNI",
+    "creators": [
+      "MONKEFUNI",
+      "ANTIPRIME",
+      "SYNACTIVE GD"
+    ],
+    "password": "free Copyable",
+    "verifier": "MONKEFUNI",
+    "verification": "https://youtu.be/UAmCRdLjNPk",
+    "percentToQualify": 100,
+    "showcase": "https://www.youtube.com/watch?v=7unTcCJ_2NM"
   },
   {
     "id": 136559718,
