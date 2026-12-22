@@ -2199,10 +2199,10 @@
     "author": "Scratch",
     "records": [
       {
-        "hz": 144,
-        "link": "https://youtu.be/dKf2EnHTpZ4?si=PaBpUYYHcnAMyQF8",
         "user": "iLunixGD",
-        "percent": 100
+        "link": "https://youtu.be/dKf2EnHTpZ4?si=PaBpUYYHcnAMyQF8",
+        "percent": 100,
+        "hz": 144
       }
     ],
     "creators": [
@@ -2212,7 +2212,7 @@
     "password": "free Copyable",
     "verifier": "Scratch",
     "verification": "https://www.youtube.com/watch?v=71uErLqF4Ic",
-    "percentToQualify": 74,
+    "percentToQualify": 100,
     "_id": "130",
     "rank": 83
   },
