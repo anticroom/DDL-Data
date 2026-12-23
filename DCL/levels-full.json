@@ -451,10 +451,16 @@
     "author": "ImfeelingGreen",
     "records": [
       {
-        "hz": 60,
-        "link": "https://youtu.be/PTZDQRP6bu4",
         "user": "bekon",
-        "percent": 100
+        "link": "https://youtu.be/PTZDQRP6bu4",
+        "percent": 100,
+        "hz": 60
+      },
+      {
+        "user": "Blytys",
+        "link": "https://youtu.be/46gN6q9gvFA?si=zsWSPXqfFjJILwrW",
+        "percent": 100,
+        "hz": 60
       }
     ],
     "creators": [
@@ -924,10 +930,16 @@
     "author": "bekon",
     "records": [
       {
-        "hz": 60,
-        "link": "https://youtu.be/D2PstC2ANak",
         "user": "MONKEFUNI",
-        "percent": 100
+        "link": "https://youtu.be/D2PstC2ANak",
+        "percent": 100,
+        "hz": 60
+      },
+      {
+        "user": "Blytys",
+        "link": "https://youtu.be/46gN6q9gvFA?si=zsWSPXqfFjJILwrW",
+        "percent": 100,
+        "hz": 60
       }
     ],
     "creators": [
@@ -959,7 +971,14 @@
     "name": "Unnamed 1",
     "rank": 38,
     "author": "stasqq",
-    "records": [],
+    "records": [
+      {
+        "user": "Blytys",
+        "link": "https://youtu.be/46gN6q9gvFA?si=zsWSPXqfFjJILwrW",
+        "percent": 100,
+        "hz": 60
+      }
+    ],
     "creators": [
       "stasqq"
     ],
@@ -1075,6 +1094,12 @@
         "link": "https://youtu.be/anoYxRTporw",
         "percent": 100,
         "hz": 60
+      },
+      {
+        "user": "Blytys",
+        "link": "https://youtu.be/46gN6q9gvFA?si=zsWSPXqfFjJILwrW",
+        "percent": 100,
+        "hz": 60
       }
     ],
     "creators": [
@@ -1163,6 +1188,12 @@
       {
         "user": "deerlover",
         "link": "https://medal.tv/games/screen-capture/clips/1BM1BcdVDui0HBvHiXU?invite=cr-MSxpMWcsNDkwNTM3MTA2",
+        "percent": 100,
+        "hz": 60
+      },
+      {
+        "user": "Blytys",
+        "link": "https://youtu.be/46gN6q9gvFA?si=zsWSPXqfFjJILwrW",
         "percent": 100,
         "hz": 60
       }
@@ -2067,6 +2098,12 @@
       {
         "user": "EmilioMadrugaR",
         "link": "https://youtu.be/N7mX9MSIZE4",
+        "percent": 100,
+        "hz": 60
+      },
+      {
+        "user": "Blytys",
+        "link": "https://youtu.be/46gN6q9gvFA?si=zsWSPXqfFjJILwrW",
         "percent": 100,
         "hz": 60
       }
