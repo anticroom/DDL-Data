@@ -2343,7 +2343,14 @@
     "note": null,
     "rank": 74,
     "author": "bistfr",
-    "records": [],
+    "records": [
+      {
+        "user": "Blytys",
+        "link": "https://youtu.be/X6V0a6zaybc?si=XzRBHVPo5O8Y6d_C",
+        "percent": 100,
+        "hz": 60
+      }
+    ],
     "creators": [
       "bistfr"
     ],
