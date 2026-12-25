@@ -372,28 +372,34 @@
     "author": "Notchipz",
     "records": [
       {
-        "hz": 240,
-        "link": "https://www.youtube.com/watch?v=hLOhmM35IAI",
         "user": "santiricca",
-        "percent": 100
+        "link": "https://www.youtube.com/watch?v=hLOhmM35IAI",
+        "percent": 100,
+        "hz": 240
       },
       {
-        "hz": 165,
-        "link": "https://youtu.be/EXIqUe6rceo",
         "user": "Eskimi",
-        "percent": 100
+        "link": "https://youtu.be/EXIqUe6rceo",
+        "percent": 100,
+        "hz": 165
       },
       {
-        "hz": 240,
-        "link": "https://www.youtube.com/watch?v=cmFqTxfuCrU",
         "user": "j2w0xngss",
-        "percent": 100
+        "link": "https://www.youtube.com/watch?v=cmFqTxfuCrU",
+        "percent": 100,
+        "hz": 240
       },
       {
-        "hz": 100,
-        "link": "https://www.youtube.com/watch?v=hjFZFlOQn2w",
         "user": "toybreaker5",
-        "percent": 100
+        "link": "https://www.youtube.com/watch?v=hjFZFlOQn2w",
+        "percent": 100,
+        "hz": 100
+      },
+      {
+        "user": "silly safford",
+        "link": "https://youtu.be/rVgELyUrW34",
+        "percent": 100,
+        "hz": 2000
       }
     ],
     "creators": [
