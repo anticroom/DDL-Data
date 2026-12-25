@@ -1828,28 +1828,34 @@
     "author": "bekon",
     "records": [
       {
-        "hz": 60,
-        "link": "https://medal.tv/games/geometry-dash/clips/n59BHixS85ZsRyJaR?invite=cr-MSx1dm0sNDg3NzgyMzIx",
         "user": "michulek",
-        "percent": 100
+        "link": "https://medal.tv/games/geometry-dash/clips/n59BHixS85ZsRyJaR?invite=cr-MSx1dm0sNDg3NzgyMzIx",
+        "percent": 100,
+        "hz": 60
       },
       {
-        "hz": 60,
-        "link": "https://medal.tv/games/geometry-dash/clips/n5p3RyfMcUe2oSyNc?invite=cr-MSxjZjcsMjgxNzg3NzY0",
         "user": "stasqq",
-        "percent": 100
+        "link": "https://medal.tv/games/geometry-dash/clips/n5p3RyfMcUe2oSyNc?invite=cr-MSxjZjcsMjgxNzg3NzY0",
+        "percent": 100,
+        "hz": 60
       },
       {
-        "hz": 60,
-        "link": "https://youtu.be/k3W_EwNA_Tc",
         "user": "trappp",
-        "percent": 100
+        "link": "https://youtu.be/k3W_EwNA_Tc",
+        "percent": 100,
+        "hz": 60
       },
       {
-        "hz": 60,
-        "link": "https://medal.tv/games/geometry-dash/clips/nz5BVpjC7OqTsC4zr?invite=cr-MSw1VGQsNjQyNDI2MDgx",
         "user": "s",
-        "percent": 100
+        "link": "https://medal.tv/games/geometry-dash/clips/nz5BVpjC7OqTsC4zr?invite=cr-MSw1VGQsNjQyNDI2MDgx",
+        "percent": 100,
+        "hz": 60
+      },
+      {
+        "user": "Blytys",
+        "link": "https://youtu.be/X6V0a6zaybc?si=XzRBHVPo5O8Y6d_C",
+        "percent": 100,
+        "hz": 60
       }
     ],
     "creators": [
