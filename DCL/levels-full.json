@@ -2275,10 +2275,16 @@
     "author": "turkey887766",
     "records": [
       {
-        "hz": 60,
-        "link": "https://youtu.be/W9fmSjX3tL4",
         "user": "Bruv961",
-        "percent": 100
+        "link": "https://youtu.be/W9fmSjX3tL4",
+        "percent": 100,
+        "hz": 60
+      },
+      {
+        "user": "Blytys",
+        "link": "https://youtu.be/X6V0a6zaybc?si=XzRBHVPo5O8Y6d_C",
+        "percent": 100,
+        "hz": 60
       }
     ],
     "creators": [],
