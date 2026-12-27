@@ -330,22 +330,6 @@
     "percentToQualify": 100
   },
   {
-    "name": "Amazing Plan",
-    "id": 154527842,
-    "author": "Blytys",
-    "creators": [
-      "Blytys"
-    ],
-    "verifier": "Blytys",
-    "verification": "https://youtu.be/I5REl6SCiII",
-    "percentToQualify": 100,
-    "password": "free Copyable",
-    "note": null,
-    "records": [],
-    "_id": "1774381455732",
-    "rank": 15
-  },
-  {
     "name": "Club Seamus",
     "id": 154580492,
     "author": "Blytys",
@@ -359,6 +343,22 @@
     "note": null,
     "records": [],
     "_id": "1774381455735",
+    "rank": 15
+  },
+  {
+    "name": "Amazing Plan",
+    "id": 154527842,
+    "author": "Blytys",
+    "creators": [
+      "Blytys"
+    ],
+    "verifier": "Blytys",
+    "verification": "https://youtu.be/I5REl6SCiII",
+    "percentToQualify": 100,
+    "password": "free Copyable",
+    "note": null,
+    "records": [],
+    "_id": "1774381455732",
     "rank": 16
   },
   {
