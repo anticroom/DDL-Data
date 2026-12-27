@@ -227,7 +227,14 @@
     "percentToQualify": 100,
     "password": "free Copyable",
     "note": null,
-    "records": [],
+    "records": [
+      {
+        "user": "MONKEFUNI",
+        "link": "https://www.youtube.com/watch?v=PThI__HZU8w",
+        "percent": 100,
+        "hz": 60
+      }
+    ],
     "_id": "1774381455731",
     "rank": 11
   },
