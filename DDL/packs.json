@@ -231,6 +231,17 @@
     "list_type": "DDL"
   },
   {
+    "id": "nine_circles_trilogy_pack",
+    "name": "Nine Circles Trilogy Pack",
+    "color": "#ff69e1",
+    "levels": [
+      "21",
+      "1773498443666",
+      "88"
+    ],
+    "list_type": "DDL"
+  },
+  {
     "id": "pointercrate_pack",
     "name": "Pointercrate Pack",
     "color": "#d4c217",
