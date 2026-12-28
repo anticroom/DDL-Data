@@ -14972,34 +14972,40 @@
     "author": "TeenHydra",
     "records": [
       {
-        "hz": 60,
-        "link": "https://youtu.be/tfsnbUuwe4g?si=xpTiddaAC3u1_Rg6",
         "user": "IIBESTIKIIA",
-        "percent": 100
+        "link": "https://youtu.be/tfsnbUuwe4g?si=xpTiddaAC3u1_Rg6",
+        "percent": 100,
+        "hz": 60
       },
       {
-        "hz": 61,
-        "link": "https://youtu.be/bTWv4CVWffE",
         "user": "luvo",
-        "percent": 100
+        "link": "https://youtu.be/bTWv4CVWffE",
+        "percent": 100,
+        "hz": 61
       },
       {
-        "hz": 240,
-        "link": "https://youtu.be/YTfBONInmCo?si=FOos2ACxYLya2ah5",
         "user": "monthmai",
-        "percent": 100
+        "link": "https://youtu.be/YTfBONInmCo?si=FOos2ACxYLya2ah5",
+        "percent": 100,
+        "hz": 240
       },
       {
-        "hz": 240,
-        "link": "https://www.youtube.com/watch?v=tyfRpLbL8xY",
         "user": "BurgerFan27",
-        "percent": 100
+        "link": "https://www.youtube.com/watch?v=tyfRpLbL8xY",
+        "percent": 100,
+        "hz": 240
       },
       {
-        "hz": 120,
-        "link": "https://youtu.be/1jCsIsbTXtU",
         "user": "Unnited",
-        "percent": 100
+        "link": "https://youtu.be/1jCsIsbTXtU",
+        "percent": 100,
+        "hz": 120
+      },
+      {
+        "user": "Managii",
+        "link": "https://youtu.be/W2HB5uelQBo",
+        "percent": 100,
+        "hz": 60
       }
     ],
     "creators": [
