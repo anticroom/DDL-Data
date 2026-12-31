@@ -3119,7 +3119,14 @@
     "note": null,
     "rank": 104,
     "author": "MONKEFUNI",
-    "records": [],
+    "records": [
+      {
+        "user": "jvy009",
+        "link": "https://youtu.be/IrE698664Bk",
+        "percent": 100,
+        "hz": 240
+      }
+    ],
     "creators": [
       "MONKEFUNI",
       "NYANCAT",
