@@ -214,7 +214,14 @@
     "note": null,
     "rank": 12,
     "author": "hogridergaming",
-    "records": [],
+    "records": [
+      {
+        "user": "j2w0xngss",
+        "link": "https://youtu.be/w5ktlWIjfyY",
+        "percent": 37,
+        "hz": 240
+      }
+    ],
     "creators": [
       "hogridergaming",
       "ThePurgatory"
