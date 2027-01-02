@@ -7547,94 +7547,100 @@
     "author": "luvoo",
     "records": [
       {
-        "hz": 240,
-        "link": "https://www.youtube.com/watch?v=MeC7hvgbtGs",
         "user": "Bananas",
-        "percent": 100
+        "link": "https://www.youtube.com/watch?v=MeC7hvgbtGs",
+        "percent": 100,
+        "hz": 240
       },
       {
-        "hz": 240,
-        "link": "https://youtu.be/bai1zqPfJP8",
         "user": "MarvelAtBer",
-        "percent": 100
+        "link": "https://youtu.be/bai1zqPfJP8",
+        "percent": 100,
+        "hz": 240
       },
       {
-        "hz": 480,
-        "link": "https://youtu.be/6IAO876Ks0s",
         "user": "Dezzi111",
-        "percent": 100
+        "link": "https://youtu.be/6IAO876Ks0s",
+        "percent": 100,
+        "hz": 480
       },
       {
-        "hz": 240,
-        "link": "https://youtu.be/ZjBR4synLxk",
         "user": "Baconwazu",
-        "percent": 100
+        "link": "https://youtu.be/ZjBR4synLxk",
+        "percent": 100,
+        "hz": 240
       },
       {
-        "hz": 180,
-        "link": "https://youtu.be/qGlgyaCLdAY?t=1279",
         "user": "FoldedZero",
-        "percent": 100
+        "link": "https://youtu.be/qGlgyaCLdAY?t=1279",
+        "percent": 100,
+        "hz": 180
       },
       {
-        "hz": 240,
-        "link": "https://youtu.be/vRSeZRWhPsg",
         "user": "MiRPacK19",
-        "percent": 100
+        "link": "https://youtu.be/vRSeZRWhPsg",
+        "percent": 100,
+        "hz": 240
       },
       {
-        "hz": 240,
-        "link": "https://youtu.be/1hzMcwrUVIE",
         "user": "astroguy",
-        "percent": 100
+        "link": "https://youtu.be/1hzMcwrUVIE",
+        "percent": 100,
+        "hz": 240
       },
       {
-        "hz": 120,
-        "link": "https://youtu.be/HTryiOa-cvg",
         "user": "lrexosu",
-        "percent": 100
+        "link": "https://youtu.be/HTryiOa-cvg",
+        "percent": 100,
+        "hz": 120
       },
       {
-        "hz": 240,
-        "link": "https://youtu.be/g5hgzAT-tX0",
         "user": "melbean627",
-        "percent": 100
+        "link": "https://youtu.be/g5hgzAT-tX0",
+        "percent": 100,
+        "hz": 240
       },
       {
-        "hz": 734,
-        "link": "https://youtu.be/Tf1mCb4YLhc?si=hgtNenpjpeH8IgAA&t=73",
         "user": "Blytys",
-        "percent": 100
+        "link": "https://youtu.be/Tf1mCb4YLhc?si=hgtNenpjpeH8IgAA&t=73",
+        "percent": 100,
+        "hz": 734
       },
       {
-        "hz": 60,
-        "link": "https://www.youtube.com/watch?v=H7x_5bnI3MM",
         "user": "PlastaniumGD",
-        "percent": 100
+        "link": "https://www.youtube.com/watch?v=H7x_5bnI3MM",
+        "percent": 100,
+        "hz": 60
       },
       {
-        "hz": 240,
-        "link": "https://medal.tv/pl/games/geometry-dash/clips/mKO9P0vpYF0EA6zY6?invite=cr-MSxMeU8sMjgxNzg3NzY0&v=259",
         "user": "stasqq",
-        "percent": 100
+        "link": "https://medal.tv/pl/games/geometry-dash/clips/mKO9P0vpYF0EA6zY6?invite=cr-MSxMeU8sMjgxNzg3NzY0&v=259",
+        "percent": 100,
+        "hz": 240
       },
       {
-        "hz": 240,
-        "link": "https://youtu.be/HYVCQB0EehM",
         "user": "TheBaconSurvivor",
-        "percent": 100
+        "link": "https://youtu.be/HYVCQB0EehM",
+        "percent": 100,
+        "hz": 240
       },
       {
-        "hz": 360,
-        "link": "https://medal.tv/games/screen-capture/clips/mSTW5XaBnVah52-Xy?invite=cr-MSx0a3csMTU4NjU1ODMw",
         "user": "Mishi",
-        "percent": 100
+        "link": "https://medal.tv/games/screen-capture/clips/mSTW5XaBnVah52-Xy?invite=cr-MSx0a3csMTU4NjU1ODMw",
+        "percent": 100,
+        "hz": 360
       },
       {
-        "hz": 60,
-        "link": "https://youtu.be/U03WY0fL9To",
         "user": "habibkitty",
-        "percent": 100
+        "link": "https://youtu.be/U03WY0fL9To",
+        "percent": 100,
+        "hz": 60
+      },
+      {
+        "user": "bubblextra",
+        "link": "https://www.youtube.com/watch?v=l-BoPPNIORQ",
+        "percent": 100,
+        "hz": 60
       }
     ],
     "creators": [
